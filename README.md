@@ -102,3 +102,5 @@ NotesCraft has no accounts, analytics or network features. Notebooks live in the
 ## License
 
 [MIT](LICENSE)
+
+Built by Rami Kronbi, engineer in Beirut — [ramikronbi.com](https://ramikronbi.com)
